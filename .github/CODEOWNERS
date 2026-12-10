@@ -1,0 +1,6 @@
+# Only the Architect's approval counts toward merging. This repository's PR and
+# issue templates are inherited by every arapsys repo, and pr-check reads the PR
+# template's sections, so a change here changes every repo's gate. The main
+# ruleset requires code-owner review, so an approval by the session account
+# (blairforce2) never counts.
+* @blairforce1
